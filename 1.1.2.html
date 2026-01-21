@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width-device-width, initial-scale=1.0">
+<title>bank UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<h1>balance:$1000</h1>
+
+<label>amount</label>
+<input type="number" placeholder="enter amount">
+<div class="buttons">
+<button class="deposit">deposit</button>
+<button class="withdraw">withdraw</button>
+</div>
+
+<div class="message">invalid amount!</div>
+</div>
+</body>
+</html>
+
+
+
+CSS
+
+
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+font-family: Arial;
+}
+
+.container{
+max-width: 400px;
+margin: 50px auto;
+padding: 20px;
+text align: center;
+}
+
+h1{
+font-size: 28px;
+margin-bottom: 20px;
+}
+label{
+display: block;
+font-size: 18px;
+text-align: left;
+margin-bottom: 8px;
+}
+input{
+width: 100%;
+padding:12px;
+font-size: 18px;
+border-radius:6px;
+border: 1px solid #ccc;
+margin-bottom:20px;
+}
+.buttons{
+display: flex;
+justify-content: space-between;
+gap: 12px;
+margin-bottom: 20px;
+}
+button{
+flex: 1;
+padding: 12px;
+font-size: 18px;
+border-radius:6px;
+border: none;
+color: white;
+cursor: pointer;
+}
+.deposit{ background: royal blue; }
+.withdraw{ background: crimson;}
+.message
+{
+font-size: 20px;
+font-weight: bold;
+color: red;
+}
+
+@media(max-width: 500px){
+h1{font-size: 24px;}
+button{font-size: 16px; padding: 10px;}
+}

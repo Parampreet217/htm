@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Admin Dashboard</title>
+  <style>
+    /* Theme colors */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+    }
+
+    /* Grid layout */
+    .dashboard {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: 60px 1fr 40px;
+      height: 100vh;
+    }
+
+    header { grid-area: header; background: lightgray; padding: 10px; }
+    .sidebar { grid-area: sidebar; background: #ddd; padding: 10px; }
+    main { grid-area: main; padding: 10px; }
+    footer { grid-area: footer; background: lightgray; text-align: center; padding: 10px; }
+
+    /* Dark mode simple class */
+    .dark {
+      background-color: #222;
+      color: white;
+    }
+    .dark header, .dark footer { background-color: #333; }
+    .dark .sidebar { background-color: #444; }
+
+    /* Simple toggle button */
+    .toggle-btn {
+      margin-left: 20px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="dashboard" id="dashboard">
+    <header>
+      Admin Dashboard
+      <button class="toggle-btn" onclick="toggleTheme()">Toggle Dark/Light</button>
+    </header>
+
+    <aside class="sidebar">
+      <ul>
+        <li>Dashboard</li>
+        <li>Users</li>
+        <li>Reports</li>
+        <li>Settings</li>
+      </ul>
+    </aside>
+
+    <main>
+      <h2>Welcome, Admin!</h2>
+      <p>This is your dashboard overview.</p>
+    </main>
+
+    <footer>
+      &copy; 2026 My Admin Panel
+    </footer>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.getElementById('dashboard').classList.toggle('dark');
+    }
+  </script>
+
+</body>
+</html>
